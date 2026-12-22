@@ -1,2 +1,3 @@
-# sousecms
-An admin-less CMS designed for LLM agents. Manage content through MCP tools — no dashboard, just your harness.
+# Союз CMS / SoUseCMS
+
+CMS спроектированная для работы с LLM-агентами. Управляй контентом сайта используя MCP-сервер — никаких админок, только твой харнес.
